@@ -5,7 +5,16 @@
 university services (course registration, exams, library, ICT, hostels, fees, academic
 calendar, student conduct).
 
-*(Fill in: names and registration numbers of all 5–7 group members before submission.)*
+## Student Information
+
+| S/N | Name         | Registration Number |
+|-----|--------------|---------------------|
+| 1   | HARISON NAFTAL MLAWA     | 2023-04-08077      |
+| 2   | SIFA OBEDI KAMENDU  | 2023-04-03883       |
+| 3  | WAKURU BISENDO MASENZA     | 2023-04-06785      |
+| 4   | SABATO ROBERT NJIGE  | 2023-04-10669       |
+| 5  | DOREEN FAUSTINE MSACKI     | 2023-04-08679      |
+| 6   | SABATO ROBERT NJIGE  | 2023-04-10669       |
 
 ---
 
